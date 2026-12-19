@@ -1,4 +1,4 @@
-# LAB Final de SQL — Avaliação de Conclusão de Módulo (SQL-12)
+# LAB Final de SQL — Avaliação de Conclusão de Módulo
 
 Repositório com a resolução da avaliação final do módulo de **SQL** do bootcamp de **Análise de Dados** da Generation Brasil.
 
